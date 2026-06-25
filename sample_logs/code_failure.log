@@ -1,0 +1,4 @@
+[2026-06-25T11:02:41Z] Compiling module payments
+[2026-06-25T11:02:48Z] src/payments/refund.py:42: error: undefined name 'caluclate_total'
+[2026-06-25T11:02:48Z] 1 error generated.
+[2026-06-25T11:02:48Z] Build FAILED

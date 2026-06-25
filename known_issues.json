@@ -1,0 +1,7 @@
+[
+  { "pattern": "no space left on device",          "cause": "Build agent ran out of disk space." },
+  { "pattern": "connection refused|connection reset", "cause": "Network/service connectivity issue on the agent." },
+  { "pattern": "could not resolve host",            "cause": "DNS resolution failure on the build agent." },
+  { "pattern": "the operation timed out|etimedout", "cause": "Operation timed out — usually infrastructure, not code." },
+  { "pattern": "unable to access .* port 443",      "cause": "Outbound network blocked or proxy issue." }
+]

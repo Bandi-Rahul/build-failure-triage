@@ -1,0 +1,5 @@
+[2026-06-25T10:14:02Z] Restoring dependencies...
+[2026-06-25T10:14:09Z] Compiling module core
+[2026-06-25T10:14:11Z] fatal: could not resolve host: artifacts.internal.example
+[2026-06-25T10:14:11Z] error: dependency restore failed
+[2026-06-25T10:14:11Z] Build FAILED
