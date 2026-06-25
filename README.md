@@ -1,5 +1,7 @@
 # Build Failure Triage
 
+[![CI](https://github.com/Bandi-Rahul/build-failure-triage/actions/workflows/ci.yml/badge.svg)](https://github.com/Bandi-Rahul/build-failure-triage/actions/workflows/ci.yml)
+
 A small tool that triages a failed CI build log: it pulls out the likely
 **root-cause error**, then decides whether the failure is a **code** problem
 (a change broke something) or an **infrastructure** problem (agent, network,

@@ -1,0 +1,21 @@
+name: CI
+
+on:
+  push:
+  pull_request:
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Triage a code failure (expect exit 0)
+        run: python triage.py sample_logs/code_failure.log
+      - name: Triage an infra failure (expect Infra verdict)
+        run: |
+          output="$(python triage.py sample_logs/infra_failure.log || true)"
+          echo "$output"
+          echo "$output" | grep -q "Verdict    : Infra"
